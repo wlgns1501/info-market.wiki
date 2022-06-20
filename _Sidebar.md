@@ -1,4 +1,4 @@
-### [HOME](https://github.com/codestates/info_trade/wiki)
+### [HOME](https://github.com/wlgns1501/info-market/wiki)
 
 ### TEAM
 * [**Team Introduction**](https://github.com/wlgns1501/info-market/wiki/Team-Introduction)
